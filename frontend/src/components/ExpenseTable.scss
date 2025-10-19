@@ -1,0 +1,45 @@
+.expense-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 10px 25px -20px rgba(0, 0, 0, 0.5);
+
+  thead {
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+  }
+
+  th,
+  td {
+    padding: 0.85rem 1.2rem;
+    text-align: left;
+  }
+
+  tbody tr:nth-child(odd) {
+    background: #f8fafc;
+  }
+
+  tbody tr:hover {
+    background: #eef2ff;
+  }
+
+  .numeric {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+  }
+}
+
+.empty-state {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 0.75rem;
+  text-align: center;
+  color: #475569;
+  box-shadow: 0 10px 25px -20px rgba(0, 0, 0, 0.5);
+}
